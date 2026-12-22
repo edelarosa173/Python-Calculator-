@@ -1,1 +1,2 @@
 # Python-Calculator-
+A beginner-friendly Python calculator built with Tkinter. This project features a graphical user interface (GUI) with buttons for addition, subtraction, multiplication, and division. It also includes decimal support, continuous calculations, input clearing, and basic error handling for invalid operations and division by zero. Built as a hands-on project to practice Python functions, loops, conditional statements, and GUI development.
