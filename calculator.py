@@ -2,7 +2,7 @@
 import tkinter as tk
 
 #create app window
-window = tk.TK()
+window = tk.Tk()
 
 window.title("Python Calculator")
 
@@ -126,7 +126,7 @@ for i in range(5):
     button_frame.columnconfigure(i, weight = 1)
 
 for i in range(4):
-    button_frame.columnconfigure(i, whight = 1)
+    button_frame.columnconfigure(i, weight = 1)
 
 window.mainloop() 
 
